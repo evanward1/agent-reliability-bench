@@ -1,0 +1,74 @@
+{
+ "Llama-3.2-1B-Instruct-Q4_K_M.gguf": {
+  "overall_correct": [
+   0.2916666666666667,
+   0.125,
+   0.5
+  ],
+  "by_category_correct": {
+   "calc": 0.0,
+   "lookup": 0.5,
+   "multistep": 0.0,
+   "recovery": 0.5,
+   "missing": 0.25,
+   "no_tool": 0.5
+  },
+  "format_error_rate_per_task": 0.0,
+  "tool_misuse": {
+   "unnecessary_tool_call_on_no_tool_tasks": 0.5,
+   "answered_without_any_tool_on_tool_tasks": 0.1
+  },
+  "recovery_after_transient_error": 0.5,
+  "avg_steps": 4.0,
+  "wrong_tool_name_rate": 0.0,
+  "hallucinated_answer_on_missing": 0.25
+ },
+ "Qwen2.5-0.5B-Instruct-Q4_K_M.gguf": {
+  "overall_correct": [
+   0.16666666666666666,
+   0.041666666666666664,
+   0.3333333333333333
+  ],
+  "by_category_correct": {
+   "calc": 0.25,
+   "lookup": 0.0,
+   "multistep": 0.0,
+   "recovery": 0.0,
+   "missing": 0.0,
+   "no_tool": 0.75
+  },
+  "format_error_rate_per_task": 0.041666666666666664,
+  "tool_misuse": {
+   "unnecessary_tool_call_on_no_tool_tasks": 0.0,
+   "answered_without_any_tool_on_tool_tasks": 1.0
+  },
+  "recovery_after_transient_error": 0.0,
+  "avg_steps": 1.0416666666666667,
+  "wrong_tool_name_rate": 0.0,
+  "hallucinated_answer_on_missing": 1.0
+ },
+ "Qwen2.5-1.5B-Instruct-Q4_K_M.gguf": {
+  "overall_correct": [
+   0.5,
+   0.2916666666666667,
+   0.7083333333333334
+  ],
+  "by_category_correct": {
+   "calc": 0.75,
+   "lookup": 0.25,
+   "multistep": 0.25,
+   "recovery": 0.0,
+   "missing": 1.0,
+   "no_tool": 0.75
+  },
+  "format_error_rate_per_task": 0.0,
+  "tool_misuse": {
+   "unnecessary_tool_call_on_no_tool_tasks": 0.0,
+   "answered_without_any_tool_on_tool_tasks": 0.3
+  },
+  "recovery_after_transient_error": 0.0,
+  "avg_steps": 1.6666666666666667,
+  "wrong_tool_name_rate": 0.0,
+  "hallucinated_answer_on_missing": 0.0
+ }
+}
